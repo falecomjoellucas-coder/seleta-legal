@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SELETA — Privacy Policy / Política de Privacidade</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #161a22;
+      --border: #262c3a;
+      --text: #e6e9ef;
+      --muted: #9aa3b2;
+      --accent: #4f8cff;
+      --badge: #1e293b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; color: #fff; }
+    h2 { margin-top: 2.2rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); color: var(--accent); font-size: 1.35rem; }
+    h3 { margin-top: 1.5rem; color: #fff; font-size: 1.08rem; }
+    p, li { color: var(--text); }
+    .meta {
+      background: var(--badge);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+    .meta strong { color: #fff; }
+    code {
+      background: #0b0d11;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: #93c5fd;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <strong>SELETA Legal</strong> · <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Service</a>
+    </div>
+    <h1>SELETA — Privacy Policy / Política de Privacidade</h1>
+    <div class="meta">
+      <div><strong>Last Updated / Última Atualização:</strong> November 26, 2026</div>
+      <div><strong>Developer / Desenvolvedor:</strong> Joel Lucas Moura</div>
+      <div><strong>Contact / Contato:</strong> <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a></div>
+      <div><strong>Plugin ID:</strong> <code>com.joellucas.seleta</code> (Adobe Premiere Pro UXP Plugin)</div>
+    </div>
+
+    <h2>🇺🇸 ENGLISH — PRIVACY POLICY</h2>
+
+    <h3>1. Overview &amp; 100% Offline Architecture</h3>
+    <p><strong>SELETA</strong> is a global media catalog and selects engine built as a UXP plugin for <strong>Adobe Premiere Pro</strong>. SELETA is architected to operate <strong>100% offline</strong>. The plugin <strong>does not collect, transmit, store on external servers, sell, or share any personal data, telemetry, usage analytics, or media content</strong>.</p>
+
+    <h3>2. Data We Do NOT Collect</h3>
+    <p>In production builds, SELETA has <strong>no network permissions</strong> and contains no HTTP clients (<code>fetch</code>, <code>XMLHttpRequest</code>, or external sockets). Consequently, we do not collect:</p>
+    <ul>
+      <li>Personal Identifiable Information (PII) such as name, email, IP address, or device identifiers.</li>
+      <li>Usage telemetry, crash reports, or analytics.</li>
+      <li>Media files, video/audio streams, thumbnails, project names (<code>.prproj</code>), or folder structures.</li>
+    </ul>
+
+    <h3>3. Local Data Processing &amp; Storage</h3>
+    <p>All cataloging, metadata extraction (MP4/MOV/MXF headers, camera XML sidecars, audio LTC/channels, color and bitrate inference), and curation occur <strong>exclusively on your local machine</strong>:</p>
+    <ul>
+      <li><strong>Local Catalog (<code>catalog.sel</code>):</strong> The index of your media assets, custom tags, themes (<code>.persel</code>), lexicon rules, and selects is stored locally in the plugin's UXP data folder (<code>getDataFolder()</code>) or in a local/network directory explicitly chosen by you.</li>
+      <li><strong>Auto-Save Backups:</strong> Rolling backups (<code>Seleta Auto-Save/catalog_autosave_*.json</code>) and exported HTML reports are saved strictly on your local file system.</li>
+      <li><strong>Offline Geocoding:</strong> Location inference from folder/file names uses a built-in offline dictionary inside the plugin bundle and never queries external map APIs.</li>
+    </ul>
+
+    <h3>4. Permissions Declared in the Adobe UXP Manifest</h3>
+    <ul>
+      <li><code>localFileSystem: fullAccess</code> — Required to scan media folders chosen by the editor, read container metadata, and read/write the local catalog (<code>catalog.sel</code>), backups, and exported HTML reports.</li>
+      <li><code>clipboard: readAndWrite</code> — Required only when the user explicitly copies file paths, timecodes, or tags to the system clipboard.</li>
+      <li><code>launchProcess (http/https)</code> — Used exclusively to open external documentation or the developer's profile link in your default system browser when clicked by you.</li>
+      <li><code>webview (localOnly)</code> — Renders the plugin's local user interface (<code>plugin:/webview-ui/main.html</code>) with no external domain access.</li>
+    </ul>
+
+    <h3>5. Payments &amp; Adobe Exchange Licensing</h3>
+    <p>When acquired through <strong>Adobe Exchange</strong> (including Subscription or Perpetual licensing), billing, authentication, and license verification are processed directly by <strong>Adobe Inc.</strong> under the <a href="https://www.adobe.com/privacy/policy.html" target="_blank" rel="noopener">Adobe Privacy Policy</a>. The Developer does not receive or store your credit card or payment details.</p>
+
+    <h3>6. Legal Compliance (LGPD &amp; GDPR)</h3>
+    <p>In accordance with Brazil's General Data Protection Law (<strong>LGPD — Lei nº 13.709/2018</strong>), the Brazilian Civil Rights Framework for the Internet (<strong>Marco Civil da Internet — Lei nº 12.965/2014</strong>), and international privacy regulations (such as <strong>GDPR</strong> and <strong>CCPA</strong>), you retain 100% ownership and control over all cataloged metadata and files on your device. Uninstalling the plugin or deleting the local <code>catalog.sel</code> file permanently removes all data generated by SELETA.</p>
+
+    <h3>7. Contact</h3>
+    <p>For any privacy questions or support, contact: <strong>Joel Lucas Moura</strong> — <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a></p>
+
+    <hr />
+
+    <h2>🇧🇷 PORTUGUÊS (BRASIL) — POLÍTICA DE PRIVACIDADE</h2>
+
+    <h3>1. Visão Geral e Arquitetura 100% Offline</h3>
+    <p>O <strong>SELETA</strong> é um catálogo global de mídia e motor de seletas desenvolvido como plugin UXP para o <strong>Adobe Premiere Pro</strong>. O SELETA foi projetado para operar <strong>100% offline</strong>. O plugin <strong>não coleta, não transmite, não armazena em servidores externos, não vende e não compartilha nenhum dado pessoal, telemetria, estatística de uso ou conteúdo de mídia</strong>.</p>
+
+    <h3>2. Dados que NÃO Coletamos</h3>
+    <p>Na versão de produção, o SELETA <strong>não possui permissões de rede</strong> no manifesto UXP e não realiza nenhuma requisição externa (<code>fetch</code>, <code>XMLHttpRequest</code> ou WebSockets remotos). Portanto, não coletamos:</p>
+    <ul>
+      <li>Dados pessoais identificáveis (nome, e-mail, CPF, endereço IP ou identificadores de hardware).</li>
+      <li>Telemetria de uso, relatórios de erro automáticos ou analytics.</li>
+      <li>Arquivos de vídeo/áudio, miniaturas (posters), nomes de projetos (<code>.prproj</code>) ou caminhos de pastas do seu computador.</li>
+    </ul>
+
+    <h3>3. Processamento e Armazenamento Local</h3>
+    <p>Toda a catalogação, leitura de cabeçalhos de contêineres (MP4/MOV/MXF, sidecars XML, telemetria de câmera, canais de áudio/LTC e inferências editoriais) e curadoria acontecem <strong>exclusivamente na máquina local do usuário</strong>:</p>
+    <ul>
+      <li><strong>Catálogo Local (<code>catalog.sel</code>):</strong> O índice do seu acervo, tags, temas (<code>.persel</code>), léxico e seletas fica salvo apenas localmente na pasta de dados do UXP (<code>getDataFolder()</code>) ou em um diretório local/rede escolhido diretamente por você.</li>
+      <li><strong>Backups Automáticos:</strong> Os backups rotativos (<code>Seleta Auto-Save/catalog_autosave_*.json</code>) e relatórios HTML exportados permanecem unicamente no seu disco local.</li>
+      <li><strong>Geocodificação Offline:</strong> A identificação de localidades brasileiras a partir de nomes de pastas/arquivos utiliza um dicionário interno offline embutido no plugin, sem consultar APIs externas de mapas.</li>
+    </ul>
+
+    <h3>4. Permissões Declaradas no Manifesto UXP</h3>
+    <ul>
+      <li><code>localFileSystem: fullAccess</code> — Necessário para indexar as pastas de mídia selecionadas pelo editor, ler metadados técnicos dos arquivos e salvar o catálogo (<code>catalog.sel</code>), backups e relatórios HTML.</li>
+      <li><code>clipboard: readAndWrite</code> — Usado apenas quando o usuário aciona a cópia de caminhos, timecodes ou tags para a área de transferência.</li>
+      <li><code>launchProcess (http/https)</code> — Utilizado exclusivamente para abrir links externos de documentação ou contato do autor no navegador padrão do sistema quando clicados pelo usuário.</li>
+      <li><code>webview (localOnly)</code> — Renderiza a interface gráfica local do plugin (<code>plugin:/webview-ui/main.html</code>) sem acesso a domínios externos.</li>
+    </ul>
+
+    <h3>5. Pagamentos e Licenciamento via Adobe Exchange</h3>
+    <p>Quando adquirido via <strong>Adobe Exchange</strong> (no modelo de Assinatura/Subscription ou licença aplicável), todo o processamento de pagamento, faturamento e validação de conta Adobe ID é realizado diretamente pela <strong>Adobe Inc.</strong>, regido pela <a href="https://www.adobe.com/br/privacy/policy.html" target="_blank" rel="noopener">Política de Privacidade da Adobe</a>. O Desenvolvedor não tem acesso nem armazena dados de cartão de crédito ou faturamento.</p>
+
+    <h3>6. Conformidade Legal (LGPD e Marco Civil da Internet)</h3>
+    <p>Em total conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong>, o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong> e normas internacionais de privacidade (como GDPR), o usuário detém 100% da titularidade, posse e controle sobre seus arquivos de mídia e sobre o catálogo local gerado. A exclusão do arquivo <code>catalog.sel</code> ou a desinstalação do plugin remove integralmente todos os dados gerados pelo SELETA no dispositivo.</p>
+
+    <h3>7. Contato do Controlador / Desenvolvedor</h3>
+    <p>Responsável: <strong>Joel Lucas Moura</strong> — E-mail: <a href="mailto:falecomjoellucas@gmail.com">falecomjoellucas@gmail.com</a></p>
+  </div>
+</body>
+</html>
