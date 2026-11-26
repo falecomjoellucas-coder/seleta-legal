@@ -3,7 +3,7 @@
 **Last Updated / Última Atualização:** November 26, 2026  
 **Developer / Desenvolvedor:** Joel Lucas Moura  
 **Contact / Contato:** falecomjoellucas@gmail.com  
-**Plugin ID:** `com.joellucas.seleta` (Adobe Premiere Pro UXP Plugin)
+**Plugin ID:** `5ea7a967` (`com.joellucas.seleta` — Adobe Premiere Pro UXP Plugin)
 
 ---
 
