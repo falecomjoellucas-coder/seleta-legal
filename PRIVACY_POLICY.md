@@ -3,7 +3,7 @@
 **Last Updated / Última Atualização:** November 26, 2026  
 **Developer / Desenvolvedor:** Joel Lucas Moura  
 **Contact / Contato:** falecomjoellucas@gmail.com  
-**Plugin ID:** `5ea7a967` (`com.joellucas.seleta` — Adobe Premiere Pro UXP Plugin)
+**Plugin ID:** `5ea7a967` (UXP Plugin for Adobe Premiere — Premiere Pro 25.6+)
 
 ---
 
@@ -14,7 +14,7 @@
 ## 🇺🇸 ENGLISH — PRIVACY POLICY
 
 ### 1. Overview & 100% Offline Architecture
-**SELETA** is a global media catalog and selects engine built as a UXP plugin for **Adobe Premiere Pro**.  
+**SELETA** is a global media catalog and selects engine built as a UXP plugin for **Adobe Premiere**.  
 SELETA is architected to operate **100% offline**. The plugin **does not collect, transmit, store on external servers, sell, or share any personal data, telemetry, usage analytics, or media content**.
 
 ### 2. Data We Do NOT Collect
@@ -30,7 +30,7 @@ All cataloging, metadata extraction (MP4/MOV/MXF headers, camera XML sidecars, a
 - **Offline Geocoding:** Location inference from folder/file names uses a built-in offline dictionary inside the plugin bundle and never queries external map APIs.
 
 ### 4. Permissions Declared in the Adobe UXP Manifest
-To perform its core functions inside Adobe Premiere Pro, SELETA requests only the following local permissions:
+To perform its core functions inside Adobe Premiere, SELETA requests only the following local permissions:
 - **`localFileSystem: fullAccess`**: Required to scan media folders chosen by the editor, read container metadata, and read/write the local catalog (`catalog.sel`), backups, and exported HTML reports.
 - **`clipboard: readAndWrite`**: Required only when the user explicitly copies file paths, timecodes, or tags to the system clipboard.
 - **`launchProcess (http/https)`**: Used exclusively to open external documentation or the developer's profile link in your default system browser when clicked by you.
@@ -54,7 +54,7 @@ For any privacy questions, audit requests, or support, contact the Developer:
 ## 🇧🇷 PORTUGUÊS (BRASIL) — POLÍTICA DE PRIVACIDADE
 
 ### 1. Visão Geral e Arquitetura 100% Offline
-O **SELETA** é um catálogo global de mídia e motor de seletas desenvolvido como plugin UXP para o **Adobe Premiere Pro**.  
+O **SELETA** é um catálogo global de mídia e motor de seletas desenvolvido como plugin UXP para o **Adobe Premiere**.  
 O SELETA foi projetado para operar **100% offline**. O plugin **não coleta, não transmite, não armazena em servidores externos, não vende e não compartilha nenhum dado pessoal, telemetria, estatística de uso ou conteúdo de mídia**.
 
 ### 2. Dados que NÃO Coletamos
@@ -70,7 +70,7 @@ Toda a catalogação, leitura de cabeçalhos de contêineres (MP4/MOV/MXF, sidec
 - **Geocodificação Offline:** A identificação de localidades brasileiras a partir de nomes de pastas/arquivos utiliza um dicionário interno offline embutido no plugin, sem consultar APIs externas de mapas.
 
 ### 4. Permissões Declaradas no Manifesto UXP
-Para funcionar dentro do Adobe Premiere Pro, o SELETA utiliza apenas permissões locais estritamente necessárias:
+Para funcionar dentro do Adobe Premiere, o SELETA utiliza apenas permissões locais estritamente necessárias:
 - **`localFileSystem: fullAccess`**: Necessário para indexar as pastas de mídia selecionadas pelo editor, ler metadados técnicos dos arquivos e salvar o catálogo (`catalog.sel`), backups e relatórios HTML.
 - **`clipboard: readAndWrite`**: Usado apenas quando o usuário aciona a cópia de caminhos, timecodes ou tags para a área de transferência.
 - **`launchProcess (http/https)`**: Utilizado exclusivamente para abrir links externos de documentação ou contato do autor no navegador padrão do sistema quando clicados pelo usuário.
