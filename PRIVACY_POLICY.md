@@ -1,6 +1,6 @@
 # SELETA — Privacy Policy / Política de Privacidade
 
-**Last Updated / Última Atualização:** November 26, 2026  
+**Last Updated / Última Atualização:** December 1, 2026  
 **Developer / Desenvolvedor:** Joel Lucas Moura  
 **Contact / Contato:** falecomjoellucas@gmail.com  
 **Plugin ID:** `5ea7a967` (UXP Plugin for Adobe Premiere — Premiere Pro 25.6+)
@@ -36,8 +36,11 @@ To perform its core functions inside Adobe Premiere, SELETA requests only the fo
 - **`launchProcess (http/https)`**: Used exclusively to open external documentation or the developer's profile link in your default system browser when clicked by you.
 - **`webview (localOnly)`**: Renders the plugin's local user interface (`plugin:/webview-ui/main.html`) with no external domain access.
 
-### 5. Payments & Adobe Exchange Licensing
-When acquired through **Adobe Exchange** (including Subscription or Perpetual licensing), billing, authentication, and license verification are processed directly by **Adobe Inc.** under the [Adobe Privacy Policy](https://www.adobe.com/privacy/policy.html). The Developer does not receive or store your credit card or payment details.
+### 5. Payments, Subscriptions & Adobe Creative Cloud Marketplace
+SELETA is distributed and billed on a recurring **Subscription** basis through the **Adobe Creative Cloud Marketplace**. Because the SELETA plugin operates 100% offline, payment and licensing data are strictly separated across three independent layers:
+- **Adobe Creative Cloud Marketplace (Adobe Inc.):** Manages your Adobe ID, plugin installation, updates, and subscription entitlement verification natively via the Adobe Creative Cloud Desktop app, governed by the [Adobe Privacy Policy](https://www.adobe.com/privacy/policy.html).
+- **Merchant of Record & Payment Processing (FastSpring / Authorized Commerce Partners):** Checkout, credit card/payment processing, invoicing, global tax/VAT compliance, recurring renewals, cancellations, and refunds are processed by the Marketplace's authorized Merchant of Record (**FastSpring**) under the [FastSpring Privacy Policy](https://fastspring.com/privacy/).
+- **Developer (Joel Lucas Moura):** The Developer **never receives, processes, or stores your credit card or payment instrument details**. The Developer only accesses aggregated/non-sensitive Marketplace payout reports and any email correspondence you voluntarily send to support.
 
 ### 6. Legal Compliance (LGPD & GDPR)
 In accordance with Brazil's General Data Protection Law (**LGPD — Lei nº 13.709/2018**), the Brazilian Civil Rights Framework for the Internet (**Marco Civil da Internet — Lei nº 12.965/2014**), and international privacy regulations (such as **GDPR** and **CCPA**):
@@ -76,8 +79,11 @@ Para funcionar dentro do Adobe Premiere, o SELETA utiliza apenas permissões loc
 - **`launchProcess (http/https)`**: Utilizado exclusivamente para abrir links externos de documentação ou contato do autor no navegador padrão do sistema quando clicados pelo usuário.
 - **`webview (localOnly)`**: Renderiza a interface gráfica local do plugin (`plugin:/webview-ui/main.html`) sem acesso a domínios externos.
 
-### 5. Pagamentos e Licenciamento via Adobe Exchange
-Quando adquirido via **Adobe Exchange** (no modelo de Assinatura/Subscription ou licença aplicável), todo o processamento de pagamento, faturamento e validação de conta Adobe ID é realizado diretamente pela **Adobe Inc.**, regido pela [Política de Privacidade da Adobe](https://www.adobe.com/br/privacy/policy.html). O Desenvolvedor não tem acesso nem armazena dados de cartão de crédito ou faturamento.
+### 5. Pagamentos, Assinatura e Adobe Creative Cloud Marketplace
+O SELETA é distribuído e cobrado no modelo de **Assinatura recorrente (Subscription)** exclusivamente por meio do **Adobe Creative Cloud Marketplace**. Como o plugin SELETA opera 100% offline, o tratamento de dados financeiros e de licença é dividido em três camadas independentes:
+- **Adobe Creative Cloud Marketplace (Adobe Inc.):** Gerencia sua conta Adobe ID, a instalação, atualizações e a verificação nativa de licença/assinatura por meio do aplicativo Adobe Creative Cloud Desktop, sob a [Política de Privacidade da Adobe](https://www.adobe.com/br/privacy/policy.html).
+- **Processamento de Pagamentos e Merchant of Record (FastSpring / Parceiros Autorizados):** O checkout, cobrança recorrente, emissão de recibos, cálculo e recolhimento de impostos/VAT, cancelamentos e reembolsos são operados pelo Merchant of Record autorizado do Marketplace (**FastSpring**), regidos pela [Política de Privacidade da FastSpring](https://fastspring.com/privacy/).
+- **Desenvolvedor (Joel Lucas Moura):** O Desenvolvedor **nunca recebe, acessa nem armazena dados de cartão de crédito ou faturamento**. O Desenvolvedor acessa apenas relatórios não sensíveis de repasse do Marketplace e eventuais e-mails enviados voluntariamente pelo usuário para suporte.
 
 ### 6. Conformidade Legal (LGPD e Marco Civil da Internet)
 Em total conformidade com a **Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)**, o **Marco Civil da Internet (Lei nº 12.965/2014)** e normas internacionais de privacidade (como GDPR):
